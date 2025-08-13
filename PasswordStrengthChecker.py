@@ -33,6 +33,6 @@ def password_checker():
         result = check_password_strength(password)
         print(result)
 
-# Run the password ch;ecker tool
+# Run the password checker tool
 if __name__ == '__main__':
     password_checker()
